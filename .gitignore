@@ -1,0 +1,29 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Виртуальное окружение
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Временные файлы
+*.tmp
+temp/
+TEMP/
+
+# Dockerfile (создается автоматически)
+Dockerfile
+
+# Логи
+*.log
+
+# Системные файлы
+Thumbs.db
+.DS_Store
+desktop.ini
